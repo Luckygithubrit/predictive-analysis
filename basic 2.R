@@ -1,0 +1,7 @@
+a<-read.csv(file.choose())
+str(a)
+summary(a)
+a<-na.omit(a)
+str(a)
+View(a)
+a&sales[is.na(a$sales)]<-mean(a&sales,na.rm=TRUE)
